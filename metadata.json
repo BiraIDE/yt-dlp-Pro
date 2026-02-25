@@ -1,0 +1,5 @@
+{
+  "name": "yt-dlp Pro",
+  "description": "A modern, responsive dashboard for yt-dlp to manage video downloads, queues, and settings.",
+  "requestFramePermissions": []
+}
